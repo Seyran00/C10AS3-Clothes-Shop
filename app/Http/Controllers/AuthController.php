@@ -19,7 +19,7 @@ class AuthController extends Controller
             'phone' => ['required', 'string'],
         ]);
 
-        $code = rand(100000, 999991);
+        $code = rand(100000, 9999999);
 
         $user = User::firstOrCreate(['phone' => $request->phone]);
         $user->update([
